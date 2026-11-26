@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Sociedad Peruana de Derecho: eventos, artículos, documentos y comunidad jurídica.">
+    <title>Sociedad Peruana de Derecho</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- Cabecera flotante: los enlaces navegan por secciones y se sincronizan al hacer scroll. -->
+    <header class="site-header" data-header>
+        <a class="brand" href="index.html" aria-label="Sociedad Peruana de Derecho, inicio">
+            <span class="brand__mark">SPD</span>
+            <span class="brand__name">Sociedad Peruana<br>de Derecho</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navegación principal">
+            <a class="nav-link is-active" href="index.html">Inicio</a>
+            <a class="nav-link" href="eventos.html">Eventos</a>
+            <a class="nav-link" href="articulos.html">Artículos</a>
+            <a class="nav-link" href="documentos.html">Documentos</a>
+            <a class="nav-link" href="conocenos.html">Conócenos</a>
+        </nav>
+
+        <a class="button button--small header-cta" href="#contacto">
+            <span class="button__star" aria-hidden="true">✦</span>
+            Agenda una consulta
+        </a>
+
+        <button class="menu-button" type="button" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="mobile-menu" data-menu-button>
+            <span></span><span></span>
+        </button>
+
+        <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+            <nav aria-label="Navegación móvil">
+                <a href="index.html">Inicio <span>01</span></a>
+                <a href="eventos.html">Eventos <span>02</span></a>
+                <a href="articulos.html">Artículos <span>03</span></a>
+                <a href="documentos.html">Documentos <span>04</span></a>
+                <a href="conocenos.html">Conócenos <span>05</span></a>
+            </nav>
+            <a class="button" href="#contacto">Agenda una consulta</a>
+        </div>
+    </header>
+
+    <div class="menu-backdrop" data-menu-backdrop></div>
+
+    <main id="contenido">
+        <!-- Hero: combina la composición editorial del original con la identidad visual suministrada. -->
+        <section class="hero section-anchor" id="inicio">
+            <div class="hero__eyebrow reveal">
+                <span>✦</span>
+                <span>Derecho internacional</span>
+                <span>Educación</span>
+                <span>Comunidad profesional</span>
+                <span>✦</span>
+            </div>
+
+            <div class="hero__copy reveal">
+                <p class="kicker">Conocimiento jurídico que conecta</p>
+                <h1>Defendemos el <em>derecho</em> con rigor y visión global.</h1>
+                <div class="hero__actions">
+                    <a class="button" href="eventos.html"><span class="button__star">✦</span> Explorar eventos</a>
+                    <a class="text-link" href="conocenos.html">Conoce nuestra labor <span>↗</span></a>
+                </div>
+            </div>
+
+            <div class="hero__visual reveal">
+                <img src="img/conoce-nuestra-historia.png"
+                    alt="Composición institucional de la Sociedad Peruana de Derecho">
+                <div class="hero__visual-shade"></div>
+                <div class="hero__award">
+                    <svg viewBox="0 0 56 56" aria-hidden="true">
+                        <path d="M28 5 34 19 49 20 38 30 41 45 28 38 15 45 18 30 7 20 22 19Z" />
+                    </svg>
+                    <span><strong>Comunidad jurídica</strong>Una red que trasciende fronteras</span>
+                </div>
+                <p class="hero__caption">Investigación · Formación · Debate jurídico</p>
+            </div>
+
+            <div class="hero__ticker ticker" aria-label="Líneas de trabajo">
+                <div class="ticker__track" data-ticker>
+                    <span>Congresos internacionales</span><i>✦</i>
+                    <span>Artículos académicos</span><i>✦</i>
+                    <span>Documentos jurídicos</span><i>✦</i>
+                    <span>Formación continua</span><i>✦</i>
+                    <span>Congresos internacionales</span><i>✦</i>
+                    <span>Artículos académicos</span><i>✦</i>
+                    <span>Documentos jurídicos</span><i>✦</i>
+                    <span>Formación continua</span><i>✦</i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eventos: tarjetas con profundidad y carrusel horizontal en pantallas pequeñas. -->
+        <section class="section section-anchor events-section" id="eventos">
+            <div class="section-heading reveal">
+                <div>
+                    <p class="eyebrow"><span>✦</span> Calendario académico</p>
+                    <h2>Encuentros que amplían<br>la <em>conversación jurídica.</em></h2>
+                </div>
+                <div class="section-heading__side">
+                    <p>Congresos, diálogos y espacios de formación con especialistas del Perú y de la comunidad
+                        internacional.</p>
+                    <div class="carousel-controls" aria-label="Controles de eventos">
+                        <button type="button" data-carousel-prev="event-carousel" aria-label="Evento anterior">←</button>
+                        <button type="button" data-carousel-next="event-carousel" aria-label="Evento siguiente">→</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-carousel" id="event-carousel" data-carousel>
+                <article class="event-card reveal">
+                    <a href="#contacto" class="event-card__image">
+                        <img src="img/ii-congreso-ponentes-principal.png"
+                            alt="Ponentes del segundo Congreso Internacional sobre Derecho Internacional">
+                        <span class="event-card__tag">Modalidad híbrida</span>
+                    </a>
+                    <div class="event-card__body">
+                        <p class="event-card__number">01</p>
+                        <div>
+                            <p class="event-card__date">24, 25 y 26 de octubre</p>
+                            <h3>II Congreso Internacional sobre Derecho Internacional</h3>
+                            <a href="#contacto" class="text-link">Ver programa <span>↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card reveal">
+                    <a href="#contacto" class="event-card__image">
+                        <img src="img/ii-congreso-ponentes-oea-espana.png"
+                            alt="Ponentes internacionales del Congreso sobre Derecho Internacional">
+                        <span class="event-card__tag">Ponentes internacionales</span>
+                    </a>
+                    <div class="event-card__body">
+                        <p class="event-card__number">02</p>
+                        <div>
+                            <p class="event-card__date">Jornada virtual</p>
+                            <h3>Perspectivas desde la OEA, España y América Latina</h3>
+                            <a href="#contacto" class="text-link">Más información <span>↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card reveal">
+                    <a href="#contacto" class="event-card__image">
+                        <img src="img/i-congreso-penal-ponentes.png"
+                            alt="Profesionales invitados al congreso penal">
+                        <span class="event-card__tag">Edición anterior</span>
+                    </a>
+                    <div class="event-card__body">
+                        <p class="event-card__number">03</p>
+                        <div>
+                            <p class="event-card__date">Memoria académica</p>
+                            <h3>I Congreso: voces globales en el debate penal</h3>
+                            <a href="#contacto" class="text-link">Revisar memorias <span>↗</span></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Artículos: reutiliza la dirección visual de la captura de artículos del proyecto. -->
+        <section class="section section-anchor articles-section" id="articulos">
+            <div class="section-heading section-heading--center reveal">
+                <p class="eyebrow"><span>✦</span> Biblioteca de ideas</p>
+                <h2>Artículos para pensar<br>el derecho <em>en perspectiva.</em></h2>
+                <p>Análisis y reflexiones actuales de una comunidad comprometida con la formación jurídica.</p>
+            </div>
+
+            <div class="article-list">
+                <article class="article-card reveal">
+                    <div class="article-card__image">
+                        <img src="img/articulos_referencia.png"
+                            alt="Corte Penal Internacional y artículos académicos especializados">
+                        <span>Derecho internacional</span>
+                    </div>
+                    <div class="article-card__content">
+                        <p class="article-card__meta">28 de septiembre · 8 min de lectura</p>
+                        <h3>Exclusión de la prueba ilícita en el ámbito de la Corte Penal Internacional</h3>
+                        <p>Una aproximación al estándar de admisibilidad probatoria y sus implicancias en la defensa de
+                            los derechos fundamentales.</p>
+                        <a class="button button--outline" href="articulos.html">Leer artículo <span>↗</span></a>
+                    </div>
+                </article>
+
+                <article class="article-card reveal">
+                    <div class="article-card__image article-card__image--cover">
+                        <img src="img/eventos_referencia.png"
+                            alt="Investigaciones y novedades sobre congreso jurídico">
+                        <span>Incendios forestales</span>
+                    </div>
+                    <div class="article-card__content">
+                        <p class="article-card__meta">17 de octubre · 6 min de lectura</p>
+                        <h3>Desafíos públicos ante incendios forestales: prevención y nuevas perspectivas</h3>
+                        <p>Responsabilidad, protección ambiental y coordinación institucional en escenarios de riesgo
+                            creciente.</p>
+                        <a class="button button--outline" href="articulos.html">Leer artículo <span>↗</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Cinta de especialidades: la duplicación permite el loop continuo sin saltos. -->
+        <section class="practice-cloud" aria-label="Áreas de estudio">
+            <div class="practice-cloud__top ticker ticker--reverse">
+                <div class="ticker__track">
+                    <span>⚖ Derecho penal</span><span>🌐 Derecho internacional</span><span>▣ Derecho ambiental</span>
+                    <span>✦ Litigación</span><span>⌂ Responsabilidad civil</span><span>§ Derecho constitucional</span>
+                    <span>⚖ Derecho penal</span><span>🌐 Derecho internacional</span><span>▣ Derecho ambiental</span>
+                    <span>✦ Litigación</span><span>⌂ Responsabilidad civil</span><span>§ Derecho constitucional</span>
+                </div>
+            </div>
+            <div class="practice-cloud__center reveal">
+                <span class="line-icon" aria-hidden="true">⚖</span>
+                <p class="eyebrow">Investigación especializada</p>
+                <h2>Áreas de <em>conocimiento</em></h2>
+                <a href="documentos.html" class="button"><span class="button__star">✦</span> Explorar documentos</a>
+            </div>
+            <div class="practice-cloud__bottom ticker">
+                <div class="ticker__track">
+                    <span>⊕ Derechos humanos</span><span>▤ Compliance</span><span>⚑ Arbitraje</span>
+                    <span>♙ Derecho comparado</span><span>⌁ Propiedad intelectual</span><span>✦ Política criminal</span>
+                    <span>⊕ Derechos humanos</span><span>▤ Compliance</span><span>⚑ Arbitraje</span>
+                    <span>♙ Derecho comparado</span><span>⌁ Propiedad intelectual</span><span>✦ Política criminal</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Documentos: panel editorial con recursos reales, preparado para incorporar enlaces posteriores. -->
+        <section class="section section-anchor documents-section" id="documentos">
+            <div class="documents-layout">
+                <div class="documents-copy reveal">
+                    <p class="eyebrow"><span>✦</span> Recursos jurídicos</p>
+                    <h2>Documentos claros.<br><em>Conocimiento útil.</em></h2>
+                    <p>Una selección de materiales académicos, convocatorias y memorias para estudiantes,
+                        profesionales y centros de estudio.</p>
+                    <div class="stat-row">
+                        <div><strong>24+</strong><span>publicaciones</span></div>
+                        <div><strong>12</strong><span>países representados</span></div>
+                        <div><strong>4</strong><span>ediciones</span></div>
+                    </div>
+                </div>
+
+                <div class="documents-list reveal">
+                    <a href="#contacto" class="document-row">
+                        <span class="document-row__index">01</span>
+                        <span><small>Convocatoria · PDF</small><strong>Convocatoria para ponentes 2026</strong></span>
+                        <span class="document-row__arrow">↓</span>
+                    </a>
+                    <a href="#contacto" class="document-row">
+                        <span class="document-row__index">02</span>
+                        <span><small>Memoria · PDF</small><strong>Memorias del II Congreso Internacional</strong></span>
+                        <span class="document-row__arrow">↓</span>
+                    </a>
+                    <a href="#contacto" class="document-row">
+                        <span class="document-row__index">03</span>
+                        <span><small>Investigación · PDF</small><strong>Serie de estudios en derecho internacional</strong></span>
+                        <span class="document-row__arrow">↓</span>
+                    </a>
+                    <a href="#contacto" class="document-row">
+                        <span class="document-row__index">04</span>
+                        <span><small>Guía · PDF</small><strong>Fundamentos para la participación académica</strong></span>
+                        <span class="document-row__arrow">↓</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conócenos: la sección institucional combina texto, fotografía real y tres principios. -->
+        <section class="section section-anchor about-section" id="conocenos">
+            <div class="about-grid">
+                <div class="about-visual reveal">
+                    <img src="img/ii-congreso-uncuyo-jueves.png"
+                        alt="Ponentes de la jornada del Congreso Internacional">
+                    <div class="about-visual__badge"><strong>SPD</strong><span>Desde el Perú<br>para la comunidad</span></div>
+                </div>
+                <div class="about-copy reveal">
+                    <p class="eyebrow"><span>✦</span> Conócenos</p>
+                    <h2>Una comunidad donde la estrategia se encuentra con el <em>pensamiento jurídico.</em></h2>
+                    <p>Somos un espacio académico y profesional dedicado a promover el estudio, la investigación y el
+                        intercambio del derecho con una mirada interdisciplinaria e internacional.</p>
+
+                    <div class="about-principles">
+                        <button class="principle is-open" type="button" aria-expanded="true">
+                            <span class="principle__number">01</span>
+                            <span class="principle__text"><strong>Nuestro propósito</strong><small>Acercar el conocimiento
+                                    jurídico a nuevas generaciones de profesionales.</small></span>
+                            <span class="principle__icon">−</span>
+                        </button>
+                        <button class="principle" type="button" aria-expanded="false">
+                            <span class="principle__number">02</span>
+                            <span class="principle__text"><strong>Nuestra visión</strong><small>Ser un referente de
+                                    articulación académica entre Perú y la comunidad internacional.</small></span>
+                            <span class="principle__icon">+</span>
+                        </button>
+                        <button class="principle" type="button" aria-expanded="false">
+                            <span class="principle__number">03</span>
+                            <span class="principle__text"><strong>Nuestro compromiso</strong><small>Crear conversaciones
+                                    rigurosas, accesibles y orientadas a la transformación.</small></span>
+                            <span class="principle__icon">+</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner final de gran escala, equivalente visual al CTA fotográfico del sitio de referencia. -->
+        <section class="impact-cta">
+            <div class="impact-cta__image">
+                <img src="img/portada_facebook_spd.png"
+                    alt="Portada institucional de la Comisión de Derecho Internacional de la SPD">
+            </div>
+            <div class="impact-cta__overlay"></div>
+            <div class="impact-cta__content reveal">
+                <p class="eyebrow eyebrow--light">Una comunidad. Una conversación.</p>
+                <h2>Conoce. Participa.<br><em>Construyamos el futuro.</em></h2>
+                <a class="button button--light" href="#contacto">Únete a la comunidad <span>↗</span></a>
+            </div>
+        </section>
+
+        <section class="section contact-section section-anchor" id="contacto">
+            <div class="contact-intro reveal">
+                <p class="eyebrow"><span>✦</span> Conversemos</p>
+                <h2>Hablemos de tu<br><em>próxima idea jurídica.</em></h2>
+                <p>Agenda una conversación, consulta por eventos o envíanos una propuesta académica.</p>
+                <div class="contact-details">
+                    <a href="mailto:contacto@spd.pe">contacto@spd.pe</a>
+                    <a href="tel:+51999999999">+51 999 999 999</a>
+                </div>
+            </div>
+
+            <form class="contact-form reveal" data-contact-form>
+                <div class="form-heading">
+                    <span class="form-heading__dot"></span>
+                    <p>Respondemos en un plazo aproximado de un día hábil.</p>
+                </div>
+                <div class="form-grid">
+                    <label>Nombre completo
+                        <input type="text" name="name" placeholder="Ingresa tu nombre" required>
+                    </label>
+                    <label>Correo electrónico
+                        <input type="email" name="email" placeholder="tu@correo.com" required>
+                    </label>
+                    <label>Teléfono
+                        <input type="tel" name="phone" placeholder="Tu número de contacto">
+                    </label>
+                    <label>Motivo de consulta
+                        <select name="service" required>
+                            <option value="">Selecciona una opción</option>
+                            <option>Participación en congresos</option>
+                            <option>Publicaciones y artículos</option>
+                            <option>Documentos académicos</option>
+                            <option>Alianzas institucionales</option>
+                        </select>
+                    </label>
+                    <label class="form-grid__full">Mensaje
+                        <textarea name="message" rows="5" placeholder="Cuéntanos cómo podemos ayudarte..."
+                            required></textarea>
+                    </label>
+                </div>
+                <button class="button form-submit" type="submit">Enviar mensaje <span>↗</span></button>
+                <p class="form-status" role="status" data-form-status></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <a class="brand brand--footer" href="index.html">
+                <span class="brand__mark">SPD</span>
+                <span class="brand__name">Sociedad Peruana<br>de Derecho</span>
+            </a>
+            <h2>Construimos comunidad<br>desde el <em>conocimiento.</em></h2>
+            <a class="button button--footer" href="eventos.html"><span class="button__star">✦</span> Próximo evento</a>
+        </div>
+        <div class="footer-grid">
+            <div>
+                <p class="footer-label">Navegación</p>
+                <a href="index.html">Inicio</a><a href="eventos.html">Eventos</a><a href="articulos.html">Artículos</a>
+                <a href="documentos.html">Documentos</a><a href="conocenos.html">Conócenos</a>
+            </div>
+            <div>
+                <p class="footer-label">Recursos</p>
+                <a href="documentos.html">Biblioteca</a><a href="eventos.html">Congresos</a><a href="articulos.html">Investigación</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <div class="footer-contact">
+                <p class="footer-label">Contacto</p>
+                <a href="tel:+51999999999">+51 999 999 999</a>
+                <a href="mailto:contacto@spd.pe">contacto@spd.pe</a>
+                <p>Lima, Perú<br>Comunidad académica internacional</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Sociedad Peruana de Derecho © <span data-year></span></p>
+            <div><a href="#inicio" aria-label="Volver al inicio">↑</a></div>
+            <p>Rigor académico · Visión internacional</p>
+        </div>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>

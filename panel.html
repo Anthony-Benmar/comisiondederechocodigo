@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Panel administrativo | SPD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+    <div class="admin-shell">
+        <aside class="sidebar" data-sidebar>
+            <a class="admin-brand" href="index.html">
+                <span class="admin-brand__mark">SPD</span>
+                <span><strong>Panel administrativo</strong><small>Comisión de Derecho Internacional</small></span>
+            </a>
+
+            <nav class="sidebar-nav" aria-label="Administración">
+                <p>General</p>
+                <button class="is-active" type="button" data-section="dashboard">
+                    <span class="nav-icon">⌂</span> Resumen
+                </button>
+                <button type="button" data-section="content">
+                    <span class="nav-icon">▤</span> Publicaciones
+                    <span class="nav-count" data-total-badge>6</span>
+                </button>
+                <button type="button" data-section="events">
+                    <span class="nav-icon">◇</span> Eventos y convocatorias
+                </button>
+                <button type="button" data-section="authors">
+                    <span class="nav-icon">♙</span> Autores
+                </button>
+
+                <p>Sistema</p>
+                <button type="button" data-section="media">
+                    <span class="nav-icon">▧</span> Biblioteca multimedia
+                </button>
+                <button type="button" data-section="settings">
+                    <span class="nav-icon">⚙</span> Configuración
+                </button>
+            </nav>
+
+            <div class="sidebar-help">
+                <span>✦</span>
+                <div><strong>Modo demostración</strong><p>Los cambios se guardan sólo en este navegador.</p></div>
+            </div>
+
+            <a class="view-site" href="index.html" target="_blank" rel="noreferrer">
+                <span>Ver sitio web</span><span>↗</span>
+            </a>
+        </aside>
+        <button class="sidebar-backdrop" data-sidebar-backdrop aria-label="Cerrar menú"></button>
+
+        <div class="admin-main">
+            <header class="topbar">
+                <button class="icon-button mobile-menu-toggle" type="button" data-sidebar-toggle aria-label="Abrir menú">☰</button>
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="search" placeholder="Buscar por título o autor..." data-global-search aria-label="Buscar publicaciones">
+                    <kbd>Ctrl K</kbd>
+                </div>
+                <div class="topbar-actions">
+                    <button class="icon-button has-notification" type="button" aria-label="Notificaciones">♢</button>
+                    <button class="profile-button" type="button" aria-label="Perfil de usuario">
+                        <span>RD</span>
+                        <span class="profile-copy"><strong>Roxana Diestra</strong><small>Administradora</small></span>
+                        <span>⌄</span>
+                    </button>
+                </div>
+            </header>
+
+            <main class="admin-content">
+                <section data-panel="dashboard">
+                    <div class="page-heading">
+                        <div>
+                            <p class="admin-eyebrow" data-current-date>Lunes, 25 de noviembre</p>
+                            <h1>Bienvenida, Roxana.</h1>
+                            <p>Gestiona publicaciones y convocatorias de la Comisión de Derecho Internacional.</p>
+                        </div>
+                        <button class="primary-button" type="button" data-create>
+                            <span>＋</span> Nuevo contenido
+                        </button>
+                    </div>
+
+                    <div class="metric-grid">
+                        <article class="metric-card">
+                            <div class="metric-card__icon metric-card__icon--blue">▤</div>
+                            <div><p>Publicaciones</p><strong data-metric-total>6</strong><span class="metric-trend">↗ 2 este mes</span></div>
+                        </article>
+                        <article class="metric-card">
+                            <div class="metric-card__icon metric-card__icon--cyan">✓</div>
+                            <div><p>Publicadas</p><strong data-metric-published>4</strong><span class="metric-note">Contenido visible</span></div>
+                        </article>
+                        <article class="metric-card">
+                            <div class="metric-card__icon metric-card__icon--amber">◷</div>
+                            <div><p>Borradores</p><strong data-metric-drafts>2</strong><span class="metric-note">Pendientes de revisión</span></div>
+                        </article>
+                        <article class="metric-card">
+                            <div class="metric-card__icon metric-card__icon--green">◇</div>
+                            <div><p>Próximos eventos</p><strong>2</strong><span class="metric-note">Convocatorias activas</span></div>
+                        </article>
+                    </div>
+
+                    <div class="dashboard-grid">
+                        <section class="admin-card activity-card">
+                            <div class="card-heading">
+                                <div><h2>Actividad reciente</h2><p>Últimos cambios realizados en el sitio.</p></div>
+                                <button class="text-button" type="button" data-open-content>Ver todo →</button>
+                            </div>
+                            <div class="activity-list">
+                                <article><span class="activity-avatar">RD</span><div><p><strong>Roxana Diestra</strong> publicó “Exclusión de la prueba ilícita en el ámbito de la CPI”.</p><small>Hoy, 9:42 a. m.</small></div><span class="activity-status">Publicado</span></article>
+                                <article><span class="activity-avatar activity-avatar--blue">AV</span><div><p><strong>Ana Valentina</strong> editó la convocatoria de ponencias.</p><small>Ayer, 4:15 p. m.</small></div><span class="activity-status activity-status--draft">Editado</span></article>
+                                <article><span class="activity-avatar activity-avatar--amber">PO</span><div><p><strong>Pablo Olmedo</strong> creó un borrador sobre política ambiental.</p><small>22 nov, 11:30 a. m.</small></div><span class="activity-status activity-status--draft">Borrador</span></article>
+                            </div>
+                        </section>
+
+                        <section class="admin-card quick-card">
+                            <div class="card-heading"><div><h2>Accesos rápidos</h2><p>Acciones frecuentes.</p></div></div>
+                            <button type="button" data-quick-create="article"><span>▤</span><div><strong>Nuevo artículo</strong><small>Crea una publicación académica</small></div><b>＋</b></button>
+                            <button type="button" data-quick-create="call"><span>◇</span><div><strong>Nueva convocatoria</strong><small>Abre un evento o postulación</small></div><b>＋</b></button>
+                            <button type="button" data-open-content><span>✓</span><div><strong>Revisar borradores</strong><small>Contenido pendiente</small></div><b>→</b></button>
+                            <button type="button" data-preview-site><span>↗</span><div><strong>Previsualizar sitio</strong><small>Revisa la versión pública</small></div><b>→</b></button>
+                        </section>
+                    </div>
+
+                    <section class="admin-card table-card">
+                        <div class="card-heading">
+                            <div><h2>Contenido reciente</h2><p>Administra artículos, eventos y convocatorias.</p></div>
+                            <button class="outline-button" type="button" data-open-content>Ver todos</button>
+                        </div>
+                        <div data-recent-table></div>
+                    </section>
+                </section>
+
+                <section data-panel="content" hidden>
+                    <div class="page-heading">
+                        <div><p class="admin-eyebrow">Gestión editorial</p><h1>Publicaciones</h1><p>Crea, edita, publica o elimina contenido del sitio.</p></div>
+                        <button class="primary-button" type="button" data-create><span>＋</span> Crear publicación</button>
+                    </div>
+                    <section class="admin-card table-card full-table-card">
+                        <div class="table-toolbar">
+                            <div class="segmented-control" role="group" aria-label="Filtrar por tipo">
+                                <button class="is-active" type="button" data-type-filter="all">Todos</button>
+                                <button type="button" data-type-filter="article">Artículos</button>
+                                <button type="button" data-type-filter="call">Convocatorias</button>
+                                <button type="button" data-type-filter="event">Eventos</button>
+                            </div>
+                            <div class="toolbar-controls">
+                                <select data-status-filter aria-label="Filtrar por estado"><option value="all">Todos los estados</option><option value="published">Publicados</option><option value="draft">Borradores</option><option value="scheduled">Programados</option></select>
+                                <button class="outline-button" type="button" data-reset>Restablecer demo</button>
+                            </div>
+                        </div>
+                        <div class="table-overflow"><div data-content-table></div></div>
+                        <div class="table-footer"><p data-results-count></p><div><button type="button" disabled>←</button><button class="is-active" type="button">1</button><button type="button" disabled>→</button></div></div>
+                    </section>
+                </section>
+
+                <section class="empty-panel" data-panel="placeholder" hidden>
+                    <div class="empty-panel__icon">◇</div>
+                    <h1 data-placeholder-title>Sección en desarrollo</h1>
+                    <p>Esta pantalla forma parte del diseño de demostración. En una versión conectada al servidor aquí se mostraría la información correspondiente.</p>
+                    <button class="primary-button" type="button" data-open-content>Ir a publicaciones</button>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <div class="modal-backdrop" data-modal-backdrop hidden>
+        <section class="editor-modal" role="dialog" aria-modal="true" aria-labelledby="editor-title">
+            <header class="editor-header">
+                <div><p class="admin-eyebrow">Gestión de contenido</p><h2 id="editor-title">Nueva publicación</h2></div>
+                <button class="icon-button" type="button" data-close-modal aria-label="Cerrar">×</button>
+            </header>
+            <form data-content-form>
+                <input type="hidden" name="id">
+                <div class="editor-grid">
+                    <div class="editor-main">
+                        <label>Título <input name="title" placeholder="Ej. Nuevas perspectivas del derecho internacional" required></label>
+                        <label>Extracto <textarea name="excerpt" rows="3" placeholder="Resume el contenido en una o dos líneas..." required></textarea></label>
+                        <label>Contenido / notas internas <textarea name="body" rows="8" placeholder="Escribe aquí el contenido, la agenda o las notas editoriales..."></textarea></label>
+                    </div>
+                    <aside class="editor-options">
+                        <label>Tipo <select name="type"><option value="article">Artículo</option><option value="call">Convocatoria</option><option value="event">Evento</option></select></label>
+                        <label>Estado <select name="status"><option value="draft">Borrador</option><option value="published">Publicado</option><option value="scheduled">Programado</option></select></label>
+                        <label>Autor / responsable <input name="author" placeholder="Nombre completo" required></label>
+                        <label>Fecha <input name="date" type="date" required></label>
+                        <label>Categoría <select name="category"><option>Derecho internacional</option><option>Derechos humanos</option><option>Derecho penal internacional</option><option>Tecnología y ambiente</option><option>Actividad académica</option></select></label>
+                        <label>URL de portada <input name="image" type="url" placeholder="https://... (opcional)"></label>
+                    </aside>
+                </div>
+                <footer class="editor-footer">
+                    <p>Los cambios se guardan de forma local para esta demostración.</p>
+                    <div><button class="outline-button" type="button" data-close-modal>Cancelar</button><button class="primary-button" type="submit">Guardar contenido</button></div>
+                </footer>
+            </form>
+        </section>
+    </div>
+
+    <div class="confirm-modal" data-confirm-modal hidden>
+        <section role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+            <div class="confirm-icon">!</div><h2 id="confirm-title">¿Eliminar publicación?</h2>
+            <p data-confirm-copy>Esta acción retirará el contenido de la lista de demostración.</p>
+            <div><button class="outline-button" type="button" data-cancel-delete>Cancelar</button><button class="danger-button" type="button" data-confirm-delete>Eliminar</button></div>
+        </section>
+    </div>
+
+    <div class="toast" data-toast role="status" aria-live="polite"><span data-toast-icon>✓</span><p data-toast-message></p></div>
+    <script type="module" src="panel.js"></script>
+</body>
+</html>

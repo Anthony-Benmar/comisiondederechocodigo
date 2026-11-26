@@ -1,0 +1,8 @@
+# Capturas y material de análisis usados durante el clon, no necesarios en producción
+Captura de pantalla*.png
+view.html
+
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+*.log
